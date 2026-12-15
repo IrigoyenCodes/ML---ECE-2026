@@ -4,8 +4,8 @@ Team: _add names_
 
 | Part | Topic | Dataset | Notebook | MLflow experiment |
 | --- | --- | --- | --- | --- |
-| I | Regression, regularization and PCA | _tbd_ | `part1/` | _tbd_ |
-| II | Clustering: K-Means vs DBSCAN vs GMM | _tbd_ | `part2/` | _tbd_ |
+| I | Regression, regularization and PCA | [100,000 UK Used Car Data set](https://www.kaggle.com/datasets/adityadesai13/used-car-dataset-ford-and-mercedes) | `part1/` | _tbd_ |
+| II | Clustering: K-Means vs DBSCAN vs GMM | [Online Retail II](https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci) | `part2/` | _tbd_ |
 
 ## Layout
 
