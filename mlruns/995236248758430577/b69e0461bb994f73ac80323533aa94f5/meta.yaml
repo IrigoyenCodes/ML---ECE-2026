@@ -1,8 +1,9 @@
 artifact_uri: ./mlruns/995236248758430577/b69e0461bb994f73ac80323533aa94f5/artifacts
+deleted_time: 1797440975959
 end_time: 1797427121178
 entry_point_name: ''
 experiment_id: '995236248758430577'
-lifecycle_stage: active
+lifecycle_stage: deleted
 run_id: b69e0461bb994f73ac80323533aa94f5
 run_name: Linear regression
 source_name: ''

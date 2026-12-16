@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/995236248758430577/48cb8538c3fb49d2b44a9365952ca997/artifacts
+end_time: 1797440971326
+entry_point_name: ''
+experiment_id: '995236248758430577'
+lifecycle_stage: active
+run_id: 48cb8538c3fb49d2b44a9365952ca997
+run_name: Data preparation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797440970796
+status: 3
+tags: []
+user_id: santi
