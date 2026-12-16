@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/268392792496191190/7395ddb4ba43463cbe0083a3ad1ab289/artifacts
+end_time: 1797434081800
+entry_point_name: ''
+experiment_id: '268392792496191190'
+lifecycle_stage: active
+run_id: 7395ddb4ba43463cbe0083a3ad1ab289
+run_name: dbscan_final
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797434079854
+status: 3
+tags: []
+user_id: ikijacomeolivares

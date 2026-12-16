@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/268392792496191190/a458990dc6fd4ad8a6c91d3eea73c9c6/artifacts
+end_time: 1797426299926
+entry_point_name: ''
+experiment_id: '268392792496191190'
+lifecycle_stage: active
+run_id: a458990dc6fd4ad8a6c91d3eea73c9c6
+run_name: kmeans_k_selection
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797426297786
+status: 3
+tags: []
+user_id: ikijacomeolivares

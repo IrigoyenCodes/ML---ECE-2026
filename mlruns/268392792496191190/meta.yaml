@@ -1,0 +1,8 @@
+artifact_location: ./mlruns/268392792496191190
+creation_time: 1797424723774
+experiment_id: '268392792496191190'
+last_update_time: 1797424723774
+lifecycle_stage: active
+name: part2_customer_segmentation
+trace_location: null
+workspace: default

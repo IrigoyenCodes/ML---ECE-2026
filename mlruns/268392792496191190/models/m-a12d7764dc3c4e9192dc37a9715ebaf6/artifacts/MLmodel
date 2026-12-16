@@ -1,0 +1,15 @@
+artifact_path: /Users/ikijacomeolivares/ML---ECE-2026/mlruns/268392792496191190/models/m-a12d7764dc3c4e9192dc37a9715ebaf6/artifacts
+flavors:
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.10.0
+    skops_trusted_types: null
+mlflow_version: 3.12.2
+model_id: m-a12d7764dc3c4e9192dc37a9715ebaf6
+model_size_bytes: 229082
+model_uuid: m-a12d7764dc3c4e9192dc37a9715ebaf6
+prompts: null
+run_id: 7395ddb4ba43463cbe0083a3ad1ab289
+utc_time_created: '2026-12-16 15:14:40.124349'
