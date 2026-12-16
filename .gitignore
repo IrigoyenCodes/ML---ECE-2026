@@ -21,3 +21,4 @@ mlflow.db
 Thumbs.db
 .vscode/
 .idea/
+part2/data/online_retail_II.csv
