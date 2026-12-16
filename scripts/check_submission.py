@@ -289,6 +289,12 @@ def check_deliverables() -> None:
             ok(f"{name} is at the repo root")
         else:
             fail(f"{name} is missing from the repo root")
+    readme = ROOT / "README.md"
+    if readme.is_file():
+        # A marker quoted in backticks is the README describing the marker, not a gap.
+        left = len(re.findall(r"(?<!`)_tbd_", readme.read_text(encoding="utf-8")))
+        if left:
+            warn(f"README.md still has {left} _tbd_ placeholder(s) to fill in")
 
 
 def main() -> int:
