@@ -1,0 +1,15 @@
+# MLflow is pinned on purpose: 3.12.2 is the last release that accepts the
+# ./mlruns folder store out of the box. From 3.13 on,
+# `mlflow ui --backend-store-uri ./mlruns` fails unless
+# MLFLOW_ALLOW_FILE_STORE=true is set.
+mlflow==3.12.2
+
+scikit-learn>=1.4
+pandas>=2.0,<3
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+
+notebook>=7
+ipykernel>=6

@@ -1,0 +1,23 @@
+# NOTE: mlruns/ is deliberately NOT ignored. It is the graded evidence
+# and must be committed. Do not add it here.
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow: deleted runs and the SQLite store newer MLflow versions create
+# by default. Only the mlruns/ folder at the repo root is submitted.
+mlruns/.trash/
+mlflow.db
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
