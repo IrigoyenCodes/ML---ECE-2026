@@ -1,8 +1,9 @@
 artifact_uri: ./mlruns/995236248758430577/48cb8538c3fb49d2b44a9365952ca997/artifacts
+deleted_time: 1797441392474
 end_time: 1797440971326
 entry_point_name: ''
 experiment_id: '995236248758430577'
-lifecycle_stage: active
+lifecycle_stage: deleted
 run_id: 48cb8538c3fb49d2b44a9365952ca997
 run_name: Data preparation
 source_name: ''
