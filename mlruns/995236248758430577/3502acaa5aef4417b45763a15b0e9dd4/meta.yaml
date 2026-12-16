@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/995236248758430577/3502acaa5aef4417b45763a15b0e9dd4/artifacts
+end_time: 1797422137574
+entry_point_name: ''
+experiment_id: '995236248758430577'
+lifecycle_stage: active
+run_id: 3502acaa5aef4417b45763a15b0e9dd4
+run_name: Linear regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797422111915
+status: 3
+tags: []
+user_id: santi

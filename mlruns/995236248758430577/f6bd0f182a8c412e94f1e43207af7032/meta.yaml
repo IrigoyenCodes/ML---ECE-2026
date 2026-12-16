@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/995236248758430577/f6bd0f182a8c412e94f1e43207af7032/artifacts
+end_time: 1797430611660
+entry_point_name: ''
+experiment_id: '995236248758430577'
+lifecycle_stage: active
+run_id: f6bd0f182a8c412e94f1e43207af7032
+run_name: PCA + linear regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797430595882
+status: 3
+tags: []
+user_id: santi

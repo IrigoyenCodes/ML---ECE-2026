@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/995236248758430577/482c2736e4eb4972a089648af66d278f/artifacts
+end_time: 1797430631961
+entry_point_name: ''
+experiment_id: '995236248758430577'
+lifecycle_stage: active
+run_id: 482c2736e4eb4972a089648af66d278f
+run_name: Ridge
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797430011377
+status: 3
+tags: []
+user_id: santi

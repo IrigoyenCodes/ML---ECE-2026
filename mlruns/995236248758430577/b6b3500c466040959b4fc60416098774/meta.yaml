@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/995236248758430577/b6b3500c466040959b4fc60416098774/artifacts
+end_time: 1797430629014
+entry_point_name: ''
+experiment_id: '995236248758430577'
+lifecycle_stage: active
+run_id: b6b3500c466040959b4fc60416098774
+run_name: PCA + Ridge
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797430611746
+status: 3
+tags: []
+user_id: santi

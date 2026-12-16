@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/995236248758430577/ac52fd7bfaca4dcdaae1177bc6d921a2/artifacts
+end_time: 1797430632018
+entry_point_name: ''
+experiment_id: '995236248758430577'
+lifecycle_stage: active
+run_id: ac52fd7bfaca4dcdaae1177bc6d921a2
+run_name: Lasso
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797430019758
+status: 3
+tags: []
+user_id: santi

@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/995236248758430577/03cca53a3077401abc411f4b42eda672/artifacts
+end_time: 1797430632072
+entry_point_name: ''
+experiment_id: '995236248758430577'
+lifecycle_stage: active
+run_id: 03cca53a3077401abc411f4b42eda672
+run_name: ElasticNet
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797430176957
+status: 3
+tags: []
+user_id: santi

@@ -1,0 +1,8 @@
+artifact_location: ./mlruns/995236248758430577
+creation_time: 1797422065062
+experiment_id: '995236248758430577'
+last_update_time: 1797422065062
+lifecycle_stage: active
+name: part1-regression
+trace_location: null
+workspace: default

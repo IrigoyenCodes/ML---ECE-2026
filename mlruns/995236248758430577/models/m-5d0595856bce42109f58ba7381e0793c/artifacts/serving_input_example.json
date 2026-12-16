@@ -1,0 +1,72 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "year",
+      "mileage",
+      "tax",
+      "mpg",
+      "engineSize",
+      "brand",
+      "model",
+      "transmission",
+      "fuelType"
+    ],
+    "data": [
+      [
+        2016,
+        28000,
+        20,
+        64.2,
+        1.0,
+        "vauxhall",
+        "Astra",
+        "Manual",
+        "Petrol"
+      ],
+      [
+        2019,
+        6692,
+        145,
+        36.2,
+        1.6,
+        "hyundi",
+        "Tucson",
+        "Semi-Auto",
+        "Petrol"
+      ],
+      [
+        2019,
+        1000,
+        145,
+        49.6,
+        2.0,
+        "bmw",
+        "3 Series",
+        "Semi-Auto",
+        "Diesel"
+      ],
+      [
+        2016,
+        8417,
+        30,
+        70.6,
+        2.0,
+        "merc",
+        "SLK",
+        "Semi-Auto",
+        "Diesel"
+      ],
+      [
+        2016,
+        51741,
+        30,
+        62.8,
+        2.0,
+        "bmw",
+        "3 Series",
+        "Semi-Auto",
+        "Diesel"
+      ]
+    ]
+  }
+}

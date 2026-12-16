@@ -1,0 +1,40 @@
+artifact_path: file:C:/Users/santi/ML---ECE-2026/mlruns/995236248758430577/models/m-a2ba11b240164d55b7f455af617b7299/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.10.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.12.2
+model_id: m-a2ba11b240164d55b7f455af617b7299
+model_size_bytes: 9376
+model_uuid: m-a2ba11b240164d55b7f455af617b7299
+prompts: null
+run_id: ac52fd7bfaca4dcdaae1177bc6d921a2
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "year", "required": true}, {"type": "long", "name":
+    "mileage", "required": true}, {"type": "long", "name": "tax", "required": true},
+    {"type": "double", "name": "mpg", "required": true}, {"type": "double", "name":
+    "engineSize", "required": true}, {"type": "string", "name": "brand", "required":
+    true}, {"type": "string", "name": "model", "required": true}, {"type": "string",
+    "name": "transmission", "required": true}, {"type": "string", "name": "fuelType",
+    "required": true}]'
+  outputs: '[{"type": "double", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-16 14:09:32.308245'
